@@ -54,7 +54,7 @@ abstract class AppDatabase : RoomDatabase() {
                     "entrecopas_db"
                 )
                     // Si hago cambios en la estructura de las tablas, dejo que Room 
-                    // borre y recree todo para no tener errores de migración en desarrollo.
+                    // borre y recreelo para no tener errores de migración en desarrollo.
                     .fallbackToDestructiveMigration()
                     .addCallback(AppDatabaseCallback(context))
                     .build()
@@ -117,7 +117,7 @@ abstract class AppDatabase : RoomDatabase() {
                 )
             )
 
-            // Creo el establecimiento donde funcionará todo
+            // Creo el establecimiento donde funcionará totalmente
             establecimientoDao.insert(
                 Establecimiento(id = 1, descEstablecimiento = "Bar Principal", direccion = "Av. Siempre Viva 123", aforo = 50)
             )

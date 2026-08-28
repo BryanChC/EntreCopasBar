@@ -58,7 +58,7 @@ class PerfilFragment : Fragment() {
     }
 
     /**
-     * Valido los datos ingresados y, si todo está bien, pido al ViewModel
+     * Valido los datos ingresados y, si esto está bien, pido al ViewModel
      * que actualice mi información en la base de datos local.
      */
     private fun guardarCambios() {

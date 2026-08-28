@@ -83,7 +83,7 @@ class CarritoViewModel(application: Application) : AndroidViewModel(application)
     /**
      * Proceso el pago final. Uso una transacción de Room para asegurar que
      * se cree la orden, se inserten los detalles y se descuente el stock al mismo tiempo.
-     * Si algo falla (ej. alguien compró el último producto mientras yo pagaba), cancelo todo.
+     * Si algo falla (ej. alguien compró el último producto mientras yo pagaba), se cancela.
      */
     fun procesarPago(fechaVencimiento: String) = viewModelScope.launch {
         _resultadoPago.value = null
