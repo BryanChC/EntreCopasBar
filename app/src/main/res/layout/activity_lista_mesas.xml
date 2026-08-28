@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/whisky_gradient"
-    tools:context=".ListaMesasActivity">
+    tools:context=".ui.admin.ListaMesasActivity">
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerViewMesas"
