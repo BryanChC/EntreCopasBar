@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">EntreCopas Bar</string>
+
+    <string name="welcome_masculino">Bienvenido, %1$s</string>
+    <string name="welcome_femenino">Bienvenida, %1$s</string>
+
+    <string name="title_tienda">Tienda</string>
+    <string name="title_juego">Juego</string>
+    <string name="title_favoritos">Favoritos</string>
+    <string name="title_perfil">Perfil</string>
+
+    <string name="menu_title">Menú</string>
+    <string name="product_search_hint">Buscar producto...</string>
+    <string name="add_to_cart_button">Añadir</string>
+
+    <string name="cart_title">Mi Carrito</string>
+    <string name="cart_total">Total: S/. %1$.2f</string>
+    <string name="cart_checkout_button">Proceder al Pago</string>
+
+    <string name="profile_title">Mi Perfil</string>
+    <string name="profile_save_changes">Guardar Cambios</string>
+    <string name="profile_update_success">Perfil actualizado con éxito</string>
+    <string name="profile_update_error">Error al actualizar el perfil</string>
+
+    <string name="game_title">¡A Jugar!</string>
+    <string name="game_create_party">Crear Partida</string>
+    <string name="game_join_party">Unirse con QR</string>
+
+    <string name="voucher_title">RECIBO DE COMPRA</string>
+    <string name="voucher_client">Cliente: %1$s</string>
+    <string name="voucher_email">Email: %1$s</string>
+    <string name="voucher_summary">Resumen de la Orden:</string>
+    <string name="voucher_total">TOTAL: S/. %1$.2f</string>
+    <string name="voucher_download">Descargar Recibo (PDF)</string>
+    <string name="voucher_close">Cerrar</string>
+
+    <string name="product_image_description">Imagen del producto en el carrito</string>
+    <string name="cart_remove_item_description">Quitar producto del carrito</string>
+    <string name="cart_decrease_quantity">Disminuir cantidad del producto</string>
+    <string name="cart_increase_quantity">Aumentar cantidad del producto</string>
+    <string name="voucher_date">Fecha: %1$s</string>
+</resources>

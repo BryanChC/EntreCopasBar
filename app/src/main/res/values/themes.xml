@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.EntreCopasBar" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_whisky</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="android:windowBackground">@color/black_bg</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        <item name="colorSurface">@color/black_bg</item>
+        <item name="colorOnSurface">@color/white</item>
+    </style>
+
+    <style name="Theme.EntreCopasBar" parent="Base.Theme.EntreCopasBar" />
+
+    <style name="Theme.EntreCopasBar.Dialog" parent="Theme.Material3.DayNight.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+
+    <style name="Theme.EntreCopasBar.DatePicker" parent="Theme.Material3.DayNight.Dialog">
+        <item name="android:colorAccent">@color/primary_whisky</item>
+        <item name="android:windowBackground">@color/dark_card</item>
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">@color/whisky_accent</item>
+    </style>
+</resources>

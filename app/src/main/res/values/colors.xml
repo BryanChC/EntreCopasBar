@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_whisky">#D48806</color>
+    <color name="primary_whisky_dark">#8B4513</color>
+    <color name="whisky_accent">#FFCC33</color>
+    <color name="black_bg">#000000</color>
+    <color name="dark_card">#1A1A1A</color>
+</resources>

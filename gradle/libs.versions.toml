@@ -1,0 +1,71 @@
+[versions]
+# --- Versiones de Plugins ---
+agp = "8.13.2"
+kotlin = "2.4.10"
+ksp = "2.3.11"
+
+# --- Versiones de Librerías Principales de AndroidX ---
+activityKtx = "1.9.0"
+appcompat = "1.7.0"
+coreKtx = "1.13.1"
+constraintlayout = "2.1.4"
+fragmentKtx = "1.8.1"
+lifecycleRuntimeKtx = "2.8.2"
+# Se añade la versión para la librería livedata-ktx.
+livedataKtx = "2.8.2"
+material = "1.12.0"
+recyclerview = "1.3.2"
+room = "2.8.4"
+navigation = "2.7.7"
+
+# --- Versiones de Librerías Adicionales ---
+glide = "4.16.0"
+kotlinxCoroutines = "1.8.0"
+
+# --- Versiones para Testing ---
+junit = "4.13.2"
+androidxJunit = "1.2.1"
+espressoCore = "3.6.1"
+
+[plugins]
+# --- Definición de Plugins del Proyecto ---
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+
+[libraries]
+# --- Librerías Principales para UI (Vistas XML) ---
+androidx-activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activityKtx" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+androidx-fragment-ktx = { group = "androidx.fragment", name = "fragment-ktx", version.ref = "fragmentKtx" }
+google-android-material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-recyclerview = { group = "androidx.recyclerview", name = "recyclerview", version.ref = "recyclerview" }
+
+# --- Librerías de Ciclo de Vida y Componentes de Arquitectura ---
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+# Se añade el alias para la librería que contiene la función de transformación .map para LiveData.
+androidx-lifecycle-livedata-ktx = { group = "androidx.lifecycle", name = "lifecycle-livedata-ktx", version.ref = "livedataKtx" }
+
+# --- Librerías para Base de Datos (Room) ---
+androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+androidx-room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+
+# --- Librería para Carga de Imágenes (Glide) ---
+glide = { group = "com.github.bumptech.glide", name = "glide", version.ref = "glide" }
+glide-compiler = { group = "com.github.bumptech.glide", name = "compiler", version.ref = "glide" }
+
+# --- Librerías de Corrutinas ---
+kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "kotlinxCoroutines" }
+
+# --- Librerías de Navegación ---
+androidx-navigation-fragment-ktx = { group = "androidx.navigation", name = "navigation-fragment-ktx", version.ref = "navigation" }
+androidx-navigation-ui-ktx = { group = "androidx.navigation", name = "navigation-ui-ktx", version.ref = "navigation" }
+
+# --- Librerías de Test ---
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "androidxJunit" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
